@@ -1,0 +1,8 @@
+{
+  "name": "jira-handoff",
+  "version": "0.1.0",
+  "description": "Hand off Jira tickets between Claude Code sessions: post a short note, then load it automatically on the ticket's branch.",
+  "author": { "name": "Paul Tran" },
+  "repository": "https://github.com/tranpaul707/Claude_Jira_Context",
+  "license": "MIT"
+}

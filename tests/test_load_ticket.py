@@ -8,7 +8,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-HOOK = Path(__file__).resolve().parents[1] / ".claude" / "hooks" / "load_ticket.py"
+HOOK = Path(__file__).resolve().parents[1] / "hooks" / "load_ticket.py"
 
 
 class LoadTicketTest(unittest.TestCase):
