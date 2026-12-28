@@ -48,14 +48,37 @@ mismatch, including uncommitted changes the note mentions that are not here.
 
 ## 4. Summarize
 
-Keep it short:
+If the ticket could not be read, skip this format and report the problem as in step 2.
 
-- **Ticket**: ID, title, status, and the goal in one sentence
-- **Note**: author and date, or "none"
+Otherwise start the summary with this banner, so it is hard to miss when skimming.
+Write nothing before the heading, not even an introduction:
+
+```markdown
+# 🎫 Jira Handoff: <ID>
+
+| | <ticket title> |
+|---|---|
+| **Status** | <status>, due <date> |
+| **📝 Note** | <author>, <date> |
+| **➡️ Next** | <the most important next step> |
+| **⛔ Don't retry** | <what failed and why, or "None"> |
+| **⚠️ Changed since note** | <mismatches from step 3> |
+```
+
+- Keep each cell to one short line. Replace any `|` in the text with `/`.
+- Leave out the due date if there is none.
+- If there is no handoff note, put "No handoff note" in the Note row and leave out the
+  last two rows. If the comments were unreadable, do the same with "Comments
+  unreadable".
+- Leave out the last row if nothing changed.
+- If step 3 shows that the note's next step is already done, say what is left now.
+
+Below the table, add only what it doesn't already say:
+
+- **Goal**: one sentence
 - **Done**
-- **Failed**: what not to try again, and why
 - **Tests**: as reported by the note, not as verified now
-- **Left to do**
-- **Mismatches**: only if there are any
+- **Left to do**: the full list, if there is more than the next step
+- **Details**: any failure or mismatch that didn't fit in the table
 
 Keep any "(unverified)" marks. Then stop and let the user choose what to do next.
