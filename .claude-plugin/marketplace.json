@@ -1,0 +1,12 @@
+{
+  "name": "jira-context",
+  "description": "Jira context handoff for Claude Code",
+  "owner": { "name": "Paul Tran" },
+  "plugins": [
+    {
+      "name": "jira-handoff",
+      "source": "./",
+      "description": "Hand off Jira tickets between Claude Code sessions."
+    }
+  ]
+}

@@ -7,7 +7,7 @@
           {
             "type": "command",
             "command": "python3",
-            "args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/load_ticket.py"],
+            "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/load_ticket.py"],
             "timeout": 10
           }
         ]
