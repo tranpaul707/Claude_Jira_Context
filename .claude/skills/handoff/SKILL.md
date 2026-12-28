@@ -58,8 +58,9 @@ unchanged. The tool, `addOrEditJiraIssueComment`, can also edit: never pass it a
 existing comment's ID. Never edit or delete comments, and never change the
 ticket's status, assignee, description or other fields.
 
-Keep the line breaks. If the tool offers a choice of text format, use one that
-preserves them.
+Send the note as HTML (`contentFormat: html`) with each line in its own `<p>`, so
+Jira keeps the line breaks. Escape `&`, `<` and `>` in the text. If HTML is
+rejected, post nothing; tell the user and show the text to paste by hand.
 
 Then read the comment back. Confirm that it is there and its first line is still
 exactly `Handoff note`. If the formatting changed, tell the user; do not repost
