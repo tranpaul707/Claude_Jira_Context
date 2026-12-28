@@ -34,8 +34,9 @@ site with made-up data.
 
 1. Create a branch named after a test ticket: `git switch -c PROJ-42-fix-login`
 2. Do some work, then run `/handoff`. Edit, approve or reject the draft.
-3. Start a new session on the same branch and send a message. Claude loads the
-   ticket and says what's left. You can also run `/pickup PROJ-42` yourself.
+3. Start a new session on the same branch. In VS Code, Claude should load the ticket
+   and say what's left without being asked. In the terminal, send a message first.
+   You can also run `/pickup PROJ-42` yourself.
 
 ## Safety
 
