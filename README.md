@@ -26,12 +26,14 @@ Jira. Use a test site with made-up data.
 The hook runs in every project where the plugin is enabled. It does nothing unless the
 branch name contains a ticket ID.
 
-## Use
+Anything after the ticket ID can be named whatever you desire
+
+## Example Use Case
 
 1. Create a branch named after a ticket: `git switch -c PROJ-42-fix-login`
 2. Do some work, then run `/jira-handoff:handoff`. Edit, approve or reject the draft.
-3. Start a new session on the same branch. In VS Code, Claude should load the ticket
-   and say what's left without being asked. In the terminal, send a message first.
+3. Start a new session on the same branch. In VS Code, Claude should load the ticket automatically
+   and say what's left without being asked. Use your Claude IDE Agent window or the chat terminal.
    You can also run `/jira-handoff:pickup PROJ-42` yourself, from any branch.
 
 ## How it works
